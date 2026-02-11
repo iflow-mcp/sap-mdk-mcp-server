@@ -1,17 +1,17 @@
 {
-  "name": "@sap/mdk-mcp-server",
+  "name": "@iflow-mcp/sap-mdk-mcp-server",
   "version": "0.4.0",
   "license": "Apache-2.0",
   "description": "Model Context Protocol (MCP) server for AI-assisted development of MDK applications.",
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/SAP/mdk-mcp-server.git"
+    "url": "git+https://github.com/iflow-mcp/sap-mdk-mcp-server.git"
   },
   "author": "SAP SE (https://www.sap.com)",
   "homepage": "https://help.sap.com/docs/MDK",
   "bin": {
-    "mdk-mcp": "./build/start.js"
+    "iflow-mcp-sap-mdk-mcp-server": "./build/start.js"
   },
   "files": [
     "build/",
@@ -50,7 +50,6 @@
     "@types/node": "^20.11.24",
     "@types/xml2js": "^0.4.14",
     "@typescript-eslint/eslint-plugin": "^8.44.0",
-    "@typescript-eslint/parser": "^8.44.0",
     "eslint": "^9.36.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-prettier": "^4.2.5",
